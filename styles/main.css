@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    background: #0a0a1a;
+    color: #e0e0e0;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem 0 2rem;
+}
+
+.title {
+    font-weight: 400;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    color: #8890aa;
+    margin: 0 0 0.5rem;
+}
+
+.mapContainer {
+    position: relative;
+}
+
+.map svg {
+    display: block;
+    background: #05050f;
+    border-radius: 6px;
+}
+
+.country {
+    fill: #23233a;
+    stroke: #34344e;
+    stroke-width: 0.4px;
+}
+
+.night {
+    fill: rgba(2, 4, 18, 0.55);
+    stroke: none;
+    pointer-events: none;
+}
+
+.terminator {
+    fill: none;
+    stroke: #ffb347;
+    stroke-width: 2;
+    filter: url(#glow);
+    pointer-events: none;
+}
+
+.sun-marker {
+    fill: #ffe066;
+    filter: url(#glow);
+    pointer-events: none;
+}
+
+.pin {
+    fill: #ff4d6d;
+    stroke: #fff;
+    stroke-width: 1.5;
+    pointer-events: none;
+}
+
+.info-panel {
+    margin-top: 1rem;
+    padding: 0.9rem 1.2rem;
+    background: rgba(20, 20, 40, 0.85);
+    border: 1px solid #2a2a45;
+    border-radius: 8px;
+    min-width: 320px;
+    text-align: center;
+}
+
+.info-panel .time {
+    font-size: 0.8rem;
+    color: #6f7890;
+    margin-bottom: 0.4rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.info-panel .city {
+    font-size: 1.05rem;
+    color: #ffe066;
+}

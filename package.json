@@ -1,0 +1,22 @@
+{
+  "name": "spacexeng",
+  "version": "1.0.0",
+  "description": "Demo page for SpaceX API",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html --dist-dir docs --no-source-maps --public-url ./"
+  },
+  "overrides": {
+    "@lezer/lr": "1.4.13"
+  },
+  "author": "wolwer1ne",
+  "license": "MIT",
+  "devDependencies": {
+    "parcel": "^2.7.0"
+  },
+  "dependencies": {
+    "d3": "^7.6.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}
