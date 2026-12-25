@@ -1,8 +1,8 @@
 body {
     margin: 0;
-    background: #0a0a1a;
+    background: #e0e0e0;
     color: #e0e0e0;
-    font-family: system-ui, -apple-system, sans-serif;
+    font-family: serif;
 }
 
 .main {
@@ -32,13 +32,13 @@ body {
 }
 
 .country {
-    fill: #23233a;
+    fill: #eca815;
     stroke: #34344e;
     stroke-width: 0.4px;
 }
 
 .night {
-    fill: rgba(2, 4, 18, 0.55);
+    fill: rgba(2, 4, 18, 0.85);
     stroke: none;
     pointer-events: none;
 }
@@ -67,7 +67,7 @@ body {
 .info-panel {
     margin-top: 1rem;
     padding: 0.9rem 1.2rem;
-    background: rgba(20, 20, 40, 0.85);
+    background: #05050f;
     border: 1px solid #2a2a45;
     border-radius: 8px;
     min-width: 320px;
