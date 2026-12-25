@@ -85,3 +85,17 @@ body {
     font-size: 1.05rem;
     color: #ffe066;
 }
+
+.local-time {
+    font-size: 1.15rem;
+    color: #ffe066;
+    font-variant-numeric: tabular-nums;
+    margin-bottom: 0.3rem;
+}
+
+.local-time .tz-name {
+    font-size: 0.8rem;
+    color: #6f7890;
+    font-variant-numeric: normal;
+    font-weight: 400;
+}
